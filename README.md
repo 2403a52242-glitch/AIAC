@@ -1,2 +1,1 @@
-# AIAC
-LAB2_1
+lab 2
